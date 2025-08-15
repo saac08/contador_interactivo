@@ -13,3 +13,16 @@
 
 - Guardar el valor del contador en localStorage.
 - Cambiar el color del número si es positivo, negativo o cero.
+
+## Ejecutar el proyecto
+
+Primero descargar el proyecto utiliza
+
+`git clone url-repositorio`
+
+Posteriormente ingresa en la consola
+
+`npm install`
+
+Y ejecuta
+`npm run dev`
